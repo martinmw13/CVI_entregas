@@ -1,0 +1,12 @@
+[project]
+name = "entregas-CVI"
+version = "0.1.0"
+description = "Entregas de TP de la materia Computer Vision I"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "opencv-python>=4.13.0.92",
+    "pyqt5>=5.15.11",
+]
